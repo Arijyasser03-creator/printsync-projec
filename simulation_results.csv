@@ -1,0 +1,19 @@
+Mode,Thread,Event,Time
+Race Condition,Thread 1,Printer is available,0.0
+Race Condition,Thread 2,Printer is available,0.0
+Race Condition,Thread 2,Started printing,0.0
+Race Condition,Thread 1,Started printing,0.0
+Race Condition,Thread 1,Finished printing,2.0
+Race Condition,Thread 2,Finished printing,2.0
+Mutex,Thread 1,Waiting for printer,2.0
+Mutex,Thread 1,Started printing,2.0
+Mutex,Thread 2,Waiting for printer,2.0
+Mutex,Thread 1,Finished printing,4.0
+Mutex,Thread 2,Started printing,4.0
+Mutex,Thread 2,Finished printing,6.0
+Semaphore,Thread 1,Waiting for printer,6.0
+Semaphore,Thread 1,Started printing,6.0
+Semaphore,Thread 2,Waiting for printer,6.0
+Semaphore,Thread 1,Finished printing,8.0
+Semaphore,Thread 2,Started printing,8.01
+Semaphore,Thread 2,Finished printing,10.01
